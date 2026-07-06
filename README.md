@@ -188,3 +188,12 @@ The project provides multiple execution options defined in the `Makefile`:
    ```
 
    ⚠ NEVER push `.env` to GitHub. Your API key will be exposed publicly.
+
+## Assets
+
+### Project Banner
+![Project Cover Banner](assets/cover_page_banner.png)
+
+### Agent Workflow Diagram
+![Agent Workflow Diagram](assets/architecture_diagram.png)
+
